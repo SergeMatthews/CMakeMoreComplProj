@@ -1,5 +1,5 @@
-#include "SquareClass.h"
+п»ї#include "SquareClass.h"
 
 Square::Square(int length) : Rectangle(length, length) {
-    figureName = "Квадрат";
+    figureName = "РљРІР°РґСЂР°С‚";
 }
